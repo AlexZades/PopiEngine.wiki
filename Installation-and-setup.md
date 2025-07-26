@@ -7,3 +7,5 @@ There are two primary ways to use popi engine for game development. If you only 
 4. Build the project using your IDE to an executable.
 5. Run the executable.
 
+#Setup
+todo
